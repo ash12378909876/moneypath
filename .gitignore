@@ -1,0 +1,24 @@
+# Local finance data and SQLite sidecar files
+finance.db
+finance.db-journal
+finance.db-shm
+finance.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+ENV/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Editor and operating system files
+.DS_Store
+.vscode/
+.idea/
