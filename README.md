@@ -12,6 +12,14 @@ Moneypath is a local personal finance tracker built with Streamlit, Python, and 
 - Export transactions to CSV.
 - Switch between light and dark themes.
 
+  <img width="1469" height="831" alt="Screenshot 2026-12-02 at 6 29 23 AM" src="https://github.com/user-attachments/assets/cd6ca1d6-aef4-4790-b4df-59933f8b9146" />
+<img width="1469" height="831" alt="Screenshot 2026-12-02 at 6 29 54 AM" src="https://github.com/user-attachments/assets/fb3d0109-fd23-4fdd-9b48-efd31d1ab1a8" />
+<img width="1469" height="831" alt="Screenshot 2026-12-02 at 6 30 23 AM" src="https://github.com/user-attachments/assets/e3024eee-7248-4683-9ed2-d5e9f8183372" />
+<img width="1469" height="831" alt="Screenshot 2026-12-02 at 6 30 45 AM" src="https://github.com/user-attachments/assets/9731f7e9-0870-403e-973d-a55297d2cf84" />
+<img width="1469" height="831" alt="Screenshot 2026-12-02 at 6 31 03 AM" src="https://github.com/user-attachments/assets/8ad7c782-ca15-43d0-a247-d3c3f0134ab1" />
+<img width="1469" height="831" alt="Screenshot 2026-12-02 at 6 31 17 AM" src="https://github.com/user-attachments/assets/3eb81cc2-a9ed-4875-bfa0-c940763fb8e3" />
+
+
 ## Run locally
 
 You need Python 3.10 or newer. From the project directory, run:
